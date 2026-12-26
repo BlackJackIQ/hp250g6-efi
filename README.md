@@ -1,8 +1,14 @@
+[![hp250-efi: from firmware to kernel in 123 ms](.github/cover.webp)](https://blackjackiq.github.io)
+
 # hp250-efi
+
+A bootloader finds the Linux kernel on disk and starts it. This one does that for the HP 250 G6 in 123 milliseconds and 10.5 KB. Hold Space during start-up and it opens the regular boot menu instead.
 
 [![CI](https://github.com/BlackJackIQ/hp250-efi/actions/workflows/ci.yml/badge.svg)](https://github.com/BlackJackIQ/hp250-efi/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/BlackJackIQ/hp250-efi)](https://github.com/BlackJackIQ/hp250-efi/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+## Technical overview
 
 Minimal, zero-dependency `#![no_std]` Rust PE32+ UEFI bootloader (**`10.5 KiB`** / `10752` bytes, `-C target-cpu=goldmont` soft-float) for **HP 250 G6 (`2XZ15ES` / board `832E`, Intel Pentium N4200 Apollo Lake, Insyde BIOS `F.72`)**. Mirrors [`BlackJackIQ/ux581-efi`](https://github.com/BlackJackIQ/ux581-efi). See [CHANGELOG.md](CHANGELOG.md).
 
